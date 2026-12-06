@@ -2,7 +2,10 @@
 
 A research/educational starter implementation for multi-class brain-tumor classification from MRI images using transfer learning with EfficientNetB0, InceptionV3, MobileNetV2, or ResNet50.
 
-> **Important:** This repository is not a medical device and is not intended for diagnosis, treatment, or clinical decision-making. Model outputs are experimental and must not be used as a substitute for review by a qualified medical professional. Performance depends on dataset quality, labeling, and external validation.
+> **Important:** This repository is not a medical device and is not intended for diagnosis, treatment, or clinical decision-making. Model outputs are experimental and must not be used as a substitute for professional medical judgment.
+
+## Thesis Document
+- [Read the Full Thesis Paper (PDF)](./Bachelor_Thesis_Md_Emam_Shafi.pdf)
 
 ## Project layout
 
@@ -39,7 +42,7 @@ pip install -e .
 
 ## Prepare the dataset
 
-Organize images into class-named subdirectories. The class folder names must be identical across all three splits. The training split determines the class order, and validation/test images are loaded using that same order.
+Organize images into class-named subdirectories. The class folder names must be identical across all three splits. The training split determines the class order, and validation/test images are loaded using that order.
 
 ```text
 data/
@@ -60,7 +63,7 @@ data/
     └── pituitary/
 ```
 
-Use the class names and split proportions appropriate to your thesis dataset. Keep patient-level separation between train, validation, and test sets to reduce data leakage. Dataset images are not included; only use data you are authorized to process.
+Use the class names and split proportions appropriate to your thesis dataset. Keep patient-level separation between train, validation, and test sets to reduce data leakage. Dataset images are not included in this repository.
 
 ## Train
 
